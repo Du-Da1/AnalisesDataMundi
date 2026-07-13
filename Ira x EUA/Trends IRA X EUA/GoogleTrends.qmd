@@ -1,0 +1,25 @@
+---
+title: "Google Trends - Irã x EUA"
+format: pdf
+editor: visual
+author: Júlia Lameiras e Maria Eduarda Oliveira 
+---
+
+## A população brasileira acompanha fatos sobre política internacional?
+
+Para responder essa questão, usamos da base de dados do Google Trends, uma ferramenta que contabiliza a frequência de busca de uma determinada palavra-chave. A partir disso, tratamos a informação com a linguagem de programação R, gerando gráficos que nos ajudassem a analisar essa temática.
+
+Nossa análise irá se basear nos seguintes termos: “EUA”, “Guerra”, “Irã”, “Israel” e “Petróleo”. Escolhidos por sua relevância com o atual cenário geopolítico, nosso objetivo com esses termos é entender, a partir de dados, se a população brasileira acompanha eventos sobre a política internacional.
+
+```{r}
+1+ 1
+```
+
+You can add options to executable code like this
+
+```{r}
+#| echo: false
+2 * 2
+```
+
+The `echo: false` option disables the printing of code (only output is displayed).

@@ -1,0 +1,29 @@
+library(gtrendsR)
+library(tidyverse)
+
+trends_raw <- gtrends(
+  keyword = c("Armas de brinquedo"),
+  geo     = "BR",                               # país: "BR" = Brasil, "US" = EUA, "" = mundo todo
+  time    = "2011-01-01 2026-04-27",            # período: "ano-mês-dia ano-mês-dia". Podem escolher o que quiserem.
+  gprop   = "web"                               # tipo de busca: "web", "news", "youtube", etc.
+)
+
+df_tempo <- trends_raw$interest_over_time |>   # acessa a tabela de série temporal
+  as_tibble() |>                               # converte para o formato tidyverse (mais legível)
+  mutate(
+    date = as.Date(date),      # garante que a coluna de data seja reconhecida como data
+    hits = as.numeric(hits)    # garante que o índice seja numérico (às vezes vem como texto)
+  )
+
+glimpse(df_tempo)
+
+df_tempo %>%
+  ggplot(aes(x = date, y = hits, color = keyword))+ geom_line() + 
+  labs(title = "Pesquisa pelo termo Armas de Brinquedo, 2011-2026)", 
+       x = "tempo", 
+       y = "índice de interesse(0 a 100)",
+       color = "Palavras-chaves")+ 
+  scale_x_date(
+    breaks = as.Date(c("2011-01-01", "2016-01-01", "2018-01-01", "2023-01-01", "2026-01-01")),
+    date_labels = "%Y"
+  ) +  theme_minimal() + theme(legend.position = "bottom")

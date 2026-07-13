@@ -1,0 +1,33 @@
+library(tidyverse)                              #biblioteca
+load("AgreementScores.Rdata")                   #import da base de dados
+ag <- dfAgree %>%         
+  select(ccode1, ccode2, year, agree) %>%       #seleção das colunas 
+  filter(ccode1 == 140 & ccode2 == 2)           #filtro do EUA e BRA -- salvo na variável ag
+  
+ag %>%                             
+  ggplot(aes(x = year, y = agree)) + geom_line() + geom_smooth(method = "lm") + 
+  labs(x="anos", y= "grau de concordância") + scale_x_continuous(breaks = c(1950, 1960, 1970, 1980, 1990, 2000, 2010, 2020)) +
+  theme_bw() + theme(axis.text.x = element_text(angle = 45, hjust = 1))
+
+library(countrycode)                           #biblioteca
+country <- codelist                            #country carregando a base de dados
+
+country[45]
+
+#Regiões: South Asia, Europe & Central Asia, Middle East & North Africa, East Asia & Pacific
+#Regiões: Sub-Saharan Africa, Latin America & Caribbean, North America
+#2) Plote um boxplot descrevendo a similaridade com os Estados Unidos por região no ano de 2024
+dfsEua <- dfAgree %>%
+  filter(ccode1 == 2) #consonantes aos votos dos EUA, se encontram na ccode1 com o número 2
+
+df <- country %>%
+  left_join(dfsEua, by = c("cown" = "ccode2"))%>%
+  filter(year == 2024)  %>%
+  filter(cown != 2) %>% #retira ele da conta, afinal não dá para EUA concordar com EUA
+  select(cown, year, region, agree)
+
+df %>% 
+  ggplot(aes(x = region, y = agree)) + 
+  geom_boxplot() + labs(x = "regiao", y = "grau de similaridade com os Eua em 2024") +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1))
+

@@ -1,0 +1,171 @@
+"ano","slug","tm_id","nome","valor_eur","valor_mi_eur","campeao","eh_campeao"
+2014,"frankreich",3377,"France",521500000,521.5,"Germany",FALSE
+2014,"england",3299,"England",527751000,527.8,"Germany",FALSE
+2014,"spanien",3375,"Spain",879500000,879.5,"Germany",FALSE
+2014,"portugal",3300,"Portugal",415001200,415,"Germany",FALSE
+2014,"deutschland",3262,"Germany",578500000,578.5,"Germany",TRUE
+2014,"brasilien",3439,"Brazil",640501250,640.5,"Germany",FALSE
+2014,"niederlande",3379,"Netherlands",341951050,342,"Germany",FALSE
+2014,"argentinien",3437,"Argentina",520904350,520.9,"Germany",FALSE
+2014,"belgien",3382,"Belgium",332550800,332.6,"Germany",FALSE
+2014,"elfenbeinkuste",3591,"Ivory Coast",192652925,192.7,"Germany",FALSE
+2014,"kroatien",3556,"Croatia",195753950,195.8,"Germany",FALSE
+2014,"vereinigte-staaten",3505,"United States",84563150,84.6,"Germany",FALSE
+2014,"ecuador",5750,"Ecuador",75655950,75.7,"Germany",FALSE
+2014,"uruguay",3449,"Uruguay",202451675,202.5,"Germany",FALSE
+2014,"schweiz",3384,"Switzerland",147952050,148,"Germany",FALSE
+2014,"italien",3376,"Italy",507800000,507.8,"Germany",FALSE
+2014,"kolumbien",3816,"Colombia",160605100,160.6,"Germany",FALSE
+2014,"griechenland",3378,"Greece",86351500,86.4,"Germany",FALSE
+2014,"japan",3435,"Japan",103411700,103.4,"Germany",FALSE
+2014,"algerien",3614,"Algeria",50017800,50,"Germany",FALSE
+2014,"russland",3448,"Russia",214601600,214.6,"Germany",FALSE
+2014,"ghana",3441,"Ghana",127756150,127.8,"Germany",FALSE
+2014,"kamerun",3434,"Cameroon",171155225,171.2,"Germany",FALSE
+2014,"mexiko",6303,"Mexico",145005800,145,"Germany",FALSE
+2014,"nigeria",3444,"Nigeria",96155500,96.2,"Germany",FALSE
+2014,"bosnien-herzegowina",3446,"Bosnia-Herzegovina",97705200,97.7,"Germany",FALSE
+2014,"sudkorea",3589,"South Korea",60916425,60.9,"Germany",FALSE
+2014,"australien",3433,"Australia",22065750,22.1,"Germany",FALSE
+2014,"chile",3700,"Chile",168713900,168.7,"Germany",FALSE
+2014,"iran",3582,"Iran",16717225,16.7,"Germany",FALSE
+2014,"costa-rica",8497,"Costa Rica",21714750,21.7,"Germany",FALSE
+2014,"honduras",3590,"Honduras",20305250,20.3,"Germany",FALSE
+2014,"norwegen",3440,"Norway",83310250,83.3,"Germany",FALSE
+2014,"marokko",3575,"Morocco",84317375,84.3,"Germany",FALSE
+2014,"senegal",3499,"Senegal",112006575,112,"Germany",FALSE
+2014,"turkei",3381,"Turkiye",218453650,218.5,"Germany",FALSE
+2014,"schweden",3557,"Sweden",139058800,139.1,"Germany",FALSE
+2014,"danemark",3436,"Denmark",124910000,124.9,"Germany",FALSE
+2014,"georgien",3669,"Georgia",19314600,19.3,"Germany",FALSE
+2014,"ukraine",3699,"Ukraine",143902200,143.9,"Germany",FALSE
+2014,"osterreich",3383,"Austria",92503025,92.5,"Germany",FALSE
+2014,"polen",3442,"Poland",175815850,175.8,"Germany",FALSE
+2014,"ungarn",3468,"Hungary",37161800,37.2,"Germany",FALSE
+2014,"serbien",3438,"Serbia",160005350,160,"Germany",FALSE
+2014,"kanada",3510,"Canada",11508250,11.5,"Germany",FALSE
+2014,"tschechien",3445,"Czechia",116607350,116.6,"Germany",FALSE
+2014,"wales",3864,"Wales",162159000,162.2,"Germany",FALSE
+2014,"schottland",3380,"Scotland",125256350,125.3,"Germany",FALSE
+2014,"paraguay",3581,"Paraguay",51959150,52,"Germany",FALSE
+2014,"irland",3509,"Republic of Ireland",100855650,100.9,"Germany",FALSE
+2014,"demokratische-republik-kongo",3854,"Democratic Republic of the Congo",18707050,18.7,"Germany",FALSE
+2014,"mali",3674,"Mali",36308250,36.3,"Germany",FALSE
+2014,"agypten",3672,"Egypt",24416350,24.4,"Germany",FALSE
+2014,"burkina-faso",5872,"Burkina Faso",25755825,25.8,"Germany",FALSE
+2014,"slowenien",3588,"Slovenia",56458750,56.5,"Germany",FALSE
+2014,"island",3574,"Iceland",33059500,33.1,"Germany",FALSE
+2018,"frankreich",3377,"France",7.93e+08,793,"France",TRUE
+2018,"england",3299,"England",604300250,604.3,"France",FALSE
+2018,"spanien",3375,"Spain",827000300,827,"France",FALSE
+2018,"portugal",3300,"Portugal",554250550,554.3,"France",FALSE
+2018,"deutschland",3262,"Germany",722750000,722.8,"France",FALSE
+2018,"brasilien",3439,"Brazil",716600100,716.6,"France",FALSE
+2018,"argentinien",3437,"Argentina",796701600,796.7,"France",FALSE
+2018,"belgien",3382,"Belgium",604750000,604.8,"France",FALSE
+2018,"marokko",3575,"Morocco",109058075,109.1,"France",FALSE
+2018,"senegal",3499,"Senegal",215452400,215.5,"France",FALSE
+2018,"schweden",3557,"Sweden",96360200,96.4,"France",FALSE
+2018,"kroatien",3556,"Croatia",346260600,346.3,"France",FALSE
+2018,"danemark",3436,"Denmark",145253950,145.3,"France",FALSE
+2018,"uruguay",3449,"Uruguay",326801850,326.8,"France",FALSE
+2018,"schweiz",3384,"Switzerland",216350850,216.4,"France",FALSE
+2018,"kolumbien",3816,"Colombia",244409100,244.4,"France",FALSE
+2018,"japan",3435,"Japan",95711725,95.7,"France",FALSE
+2018,"russland",3448,"Russia",162801600,162.8,"France",FALSE
+2018,"polen",3442,"Poland",219108125,219.1,"France",FALSE
+2018,"serbien",3438,"Serbia",222311150,222.3,"France",FALSE
+2018,"mexiko",6303,"Mexico",204354400,204.4,"France",FALSE
+2018,"nigeria",3444,"Nigeria",104503625,104.5,"France",FALSE
+2018,"sudkorea",3589,"South Korea",68915600,68.9,"France",FALSE
+2018,"agypten",3672,"Egypt",63013775,63,"France",FALSE
+2018,"island",3574,"Iceland",49612525,49.6,"France",FALSE
+2018,"australien",3433,"Australia",27564200,27.6,"France",FALSE
+2018,"tunesien",3670,"Tunisia",36565750,36.6,"France",FALSE
+2018,"saudi-arabien",3807,"Saudi Arabia",12618450,12.6,"France",FALSE
+2018,"panama",3577,"Panama",12400,0,"France",FALSE
+2018,"iran",3582,"Iran",25715950,25.7,"France",FALSE
+2018,"peru",3584,"Peru",29061950,29.1,"France",FALSE
+2018,"costa-rica",8497,"Costa Rica",52660900,52.7,"France",FALSE
+2018,"niederlande",3379,"Netherlands",365750100,365.8,"France",FALSE
+2018,"norwegen",3440,"Norway",56208750,56.2,"France",FALSE
+2018,"elfenbeinkuste",3591,"Ivory Coast",176005900,176,"France",FALSE
+2018,"turkei",3381,"Turkiye",256752725,256.8,"France",FALSE
+2018,"vereinigte-staaten",3505,"United States",76717925,76.7,"France",FALSE
+2018,"ecuador",5750,"Ecuador",88107200,88.1,"France",FALSE
+2018,"italien",3376,"Italy",853500000,853.5,"France",FALSE
+2018,"griechenland",3378,"Greece",147105800,147.1,"France",FALSE
+2018,"georgien",3669,"Georgia",17717950,17.7,"France",FALSE
+2018,"algerien",3614,"Algeria",219013250,219,"France",FALSE
+2018,"ukraine",3699,"Ukraine",135507300,135.5,"France",FALSE
+2018,"osterreich",3383,"Austria",157506375,157.5,"France",FALSE
+2018,"ghana",3441,"Ghana",144509950,144.5,"France",FALSE
+2018,"ungarn",3468,"Hungary",18069225,18.1,"France",FALSE
+2018,"kamerun",3434,"Cameroon",46761425,46.8,"France",FALSE
+2018,"kanada",3510,"Canada",13012600,13,"France",FALSE
+2018,"tschechien",3445,"Czechia",68808025,68.8,"France",FALSE
+2018,"wales",3864,"Wales",247004575,247,"France",FALSE
+2018,"schottland",3380,"Scotland",115007550,115,"France",FALSE
+2018,"paraguay",3581,"Paraguay",83756850,83.8,"France",FALSE
+2018,"bosnien-herzegowina",3446,"Bosnia-Herzegovina",126757900,126.8,"France",FALSE
+2018,"kosovo",53982,"Kosovo",35258575,35.3,"France",FALSE
+2018,"irland",3509,"Republic of Ireland",124002700,124,"France",FALSE
+2018,"demokratische-republik-kongo",3854,"Democratic Republic of the Congo",92308350,92.3,"France",FALSE
+2018,"mali",3674,"Mali",105760125,105.8,"France",FALSE
+2022,"frankreich",3377,"France",1485500000,1485.5,"Argentina",FALSE
+2022,"england",3299,"England",1483200000,1483.2,"Argentina",FALSE
+2022,"spanien",3375,"Spain",1290500850,1290.5,"Argentina",FALSE
+2022,"portugal",3300,"Portugal",957600000,957.6,"Argentina",FALSE
+2022,"deutschland",3262,"Germany",1267500800,1267.5,"Argentina",FALSE
+2022,"brasilien",3439,"Brazil",1247700300,1247.7,"Argentina",FALSE
+2022,"niederlande",3379,"Netherlands",790700550,790.7,"Argentina",FALSE
+2022,"argentinien",3437,"Argentina",825100000,825.1,"Argentina",TRUE
+2022,"belgien",3382,"Belgium",872400000,872.4,"Argentina",FALSE
+2022,"marokko",3575,"Morocco",235923175,235.9,"Argentina",FALSE
+2022,"senegal",3499,"Senegal",411705350,411.7,"Argentina",FALSE
+2022,"kroatien",3556,"Croatia",428900200,428.9,"Argentina",FALSE
+2022,"vereinigte-staaten",3505,"United States",318808250,318.8,"Argentina",FALSE
+2022,"ecuador",5750,"Ecuador",77615025,77.6,"Argentina",FALSE
+2022,"danemark",3436,"Denmark",341002650,341,"Argentina",FALSE
+2022,"uruguay",3449,"Uruguay",454905850,454.9,"Argentina",FALSE
+2022,"schweiz",3384,"Switzerland",332300300,332.3,"Argentina",FALSE
+2022,"japan",3435,"Japan",131311475,131.3,"Argentina",FALSE
+2022,"ghana",3441,"Ghana",144006925,144,"Argentina",FALSE
+2022,"polen",3442,"Poland",331601400,331.6,"Argentina",FALSE
+2022,"serbien",3438,"Serbia",376509850,376.5,"Argentina",FALSE
+2022,"kamerun",3434,"Cameroon",148305575,148.3,"Argentina",FALSE
+2022,"kanada",3510,"Canada",157008850,157,"Argentina",FALSE
+2022,"mexiko",6303,"Mexico",315004350,315,"Argentina",FALSE
+2022,"wales",3864,"Wales",190606625,190.6,"Argentina",FALSE
+2022,"sudkorea",3589,"South Korea",150918625,150.9,"Argentina",FALSE
+2022,"australien",3433,"Australia",37415900,37.4,"Argentina",FALSE
+2022,"tunesien",3670,"Tunisia",41914725,41.9,"Argentina",FALSE
+2022,"saudi-arabien",3807,"Saudi Arabia",17712850,17.7,"Argentina",FALSE
+2022,"iran",3582,"Iran",61611525,61.6,"Argentina",FALSE
+2022,"costa-rica",8497,"Costa Rica",19716975,19.7,"Argentina",FALSE
+2022,"katar",14162,"Qatar",7961400,8,"Argentina",FALSE
+2022,"norwegen",3440,"Norway",254510075,254.5,"Argentina",FALSE
+2022,"elfenbeinkuste",3591,"Ivory Coast",371803500,371.8,"Argentina",FALSE
+2022,"turkei",3381,"Turkiye",387602225,387.6,"Argentina",FALSE
+2022,"schweden",3557,"Sweden",216405050,216.4,"Argentina",FALSE
+2022,"italien",3376,"Italy",1.077e+09,1077,"Argentina",FALSE
+2022,"kolumbien",3816,"Colombia",352606275,352.6,"Argentina",FALSE
+2022,"griechenland",3378,"Greece",100506500,100.5,"Argentina",FALSE
+2022,"georgien",3669,"Georgia",45010275,45,"Argentina",FALSE
+2022,"algerien",3614,"Algeria",243212625,243.2,"Argentina",FALSE
+2022,"ukraine",3699,"Ukraine",247101700,247.1,"Argentina",FALSE
+2022,"russland",3448,"Russia",244204300,244.2,"Argentina",FALSE
+2022,"osterreich",3383,"Austria",354704400,354.7,"Argentina",FALSE
+2022,"ungarn",3468,"Hungary",69511050,69.5,"Argentina",FALSE
+2022,"tschechien",3445,"Czechia",236108550,236.1,"Argentina",FALSE
+2022,"nigeria",3444,"Nigeria",265906100,265.9,"Argentina",FALSE
+2022,"schottland",3380,"Scotland",290504950,290.5,"Argentina",FALSE
+2022,"paraguay",3581,"Paraguay",114506375,114.5,"Argentina",FALSE
+2022,"bosnien-herzegowina",3446,"Bosnia-Herzegovina",113214725,113.2,"Argentina",FALSE
+2022,"kosovo",53982,"Kosovo",86962625,87,"Argentina",FALSE
+2022,"irland",3509,"Republic of Ireland",134903000,134.9,"Argentina",FALSE
+2022,"demokratische-republik-kongo",3854,"Democratic Republic of the Congo",75710975,75.7,"Argentina",FALSE
+2022,"mali",3674,"Mali",116905475,116.9,"Argentina",FALSE
+2022,"agypten",3672,"Egypt",163216950,163.2,"Argentina",FALSE
+2022,"burkina-faso",5872,"Burkina Faso",62205750,62.2,"Argentina",FALSE
+2022,"slowenien",3588,"Slovenia",139962600,140,"Argentina",FALSE
